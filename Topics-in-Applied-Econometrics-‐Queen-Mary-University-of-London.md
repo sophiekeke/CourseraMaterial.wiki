@@ -1,2 +1,2 @@
--*Choosing Between Fixed Effects and Random Effects Models
+*-Choosing Between Fixed Effects and Random Effects Models
 This lecture discusses the two different empirical approaches for choosing between fixed effects and random effects models. It covers the theoretical reasons for using each approach and introduces the Hausman test as a method for making the decision. The lecture also explains the key differences between fixed effects and random effects models and provides guidance on when to use each approach.
