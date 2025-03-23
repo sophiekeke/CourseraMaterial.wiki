@@ -1,4 +1,4 @@
-week 1
+## Week 1
 Let's Play with Data!
 To get us started, here are some sites you can try out to play with data!
 
