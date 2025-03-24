@@ -14,7 +14,7 @@ You can also break down the data into different subpopulations using this intera
  With this visualization, you can change the time, sex, and age. This can be useful to answer a questions like: How do older females (65+) spend their mornings (10:00-10:29 am) compared to younger females (ages 15-24)?
 
 
-## Week
+## Week 2
 Modern Infographics
 The word infographic comes from a combination of the words “information” and “graphic”.  While there are no clear definitions for infographics, generally, these figures should display information with varying levels complexity and sophistication to the viewer in a clear and concise way.
 
